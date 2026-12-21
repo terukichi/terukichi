@@ -1,6 +1,6 @@
 # Portfolio
 
-## Language I'm studying
+## Languages I'm studying
 
 [![My_Skills](https://skillicons.dev/icons?i=c,cpp,py,julia,emacs&perline=10)](https://skillicons.dev)
 
