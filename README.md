@@ -24,4 +24,4 @@
 
 ## Trophies
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=terukichi)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=terukichi&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
